@@ -1,5 +1,8 @@
 <h1 align="center">stop-yap</h1>
 
+> [!IMPORTANT]
+> Moved to [joezhuo2/skills](https://github.com/joezhuo2/skills/tree/main/stop-yap). This repo is archived and gets no updates.
+
 <p align="center">
   <a href="https://www.npmjs.com/package/stop-yap"><img src="https://img.shields.io/npm/v/stop-yap?logo=npm&color=orange" alt="npm version"></a>
   <a href="https://www.npmjs.com/package/stop-yap"><img src="https://img.shields.io/npm/dt/stop-yap?logo=npm&color=blue" alt="npm downloads"></a>
